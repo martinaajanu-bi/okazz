@@ -1,4 +1,6 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:okazz/BasePage.dart';
 import 'package:okazz/EndLogin.dart';
 import 'package:okazz/FindingOfCar.dart';
@@ -52,7 +54,7 @@ class Loginscreen extends StatelessWidget {
               // Password Field
               TextField(
                 controller: passwordController,
-                obscureText: true,
+                // obscureText: true,
                 style: TextStyle(color: Colors.white),
                 decoration: InputDecoration(
                   hintText: "Password",
@@ -108,13 +110,10 @@ class Loginscreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(30),
                     ),
                   ),
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => BasePage(),
-                      ),
-                    );
+                  onPressed: () async {
+                    await FirebaseAuth.instance.signInWithEmailAndPassword(
+                        email: emailController.text.trim(),
+                        password: passwordController.text.trim()).whenComplete(()=> Get.to(() => BasePage()));
                   },
                   child: Text(
                     "Login",
