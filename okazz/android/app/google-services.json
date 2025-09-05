@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821096768965",
+    "project_id": "okazz-243e6",
+    "storage_bucket": "okazz-243e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821096768965:android:07c338bd5c31f429b797ac",
+        "android_client_info": {
+          "package_name": "com.example.okazz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN2kZuZrfqOtjmumUYQvYQGEN05YEiAK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
